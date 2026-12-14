@@ -12,10 +12,10 @@ ZennとQiitaで公開している「AIが書いたコードを読む練習」の
 | 2 | [平均を求める関数が`None`を返すのはなぜ？](https://zenn.dev/riko111/articles/5ec7158ba72dba) | 掲載済み：[average.py](./average.py) | `02-average/` |
 | 3 | [「受注0件」って何？](https://zenn.dev/riko111/articles/f22a332f3655a7) | 掲載済み：[DB初期化](./3rd_db_init.sql)、[集計SQL](./order_0_count.sql) | `03-zero-orders/` |
 | 4 | [重複を削除する関数は、どちらの値を残す？](https://zenn.dev/riko111/articles/3a3185e066e1cc) | 掲載済み：[remove_duplicates.py](./remove_duplicates.py) | `04-remove-duplicates/` |
-| 番外編 | [2019年の私とClaudeが、同じFORTRANを移植したら](https://qiita.com/riko111/items/2875c8cc81c599024854) | このリポジトリには未掲載。コードは記事本文にあります。 | `extras/fortran-machine-epsilon/` |
+| 番外編 | [2019年の私とClaudeが、同じFORTRANを移植したら](https://qiita.com/riko111/items/2875c8cc81c599024854) | 別リポジトリに掲載：[Numerical_calculation](https://github.com/riko111/Numerical_calculation) | このリポジトリには配置しません |
 
-「掲載済み」のリンクは、今あるファイルを指しています。右端のフォルダは整理後の予定で、まだ作成していません。
+本編の「掲載済み」は、今あるファイルへのリンクです。右端の本編フォルダは整理後の予定で、まだ作成していません。
 
 ## サンプルコードの置き方
 
-本編は記事の番号ごとに1フォルダ、番号のない番外編は `extras/` の下に置きます。記事内で見比べる複数の版や、実行に必要なサンプルデータは、同じ記事のフォルダにまとめます。
+本編は記事の番号ごとに1フォルダにまとめます。記事内で見比べる複数の版や、実行に必要なサンプルデータは、同じ記事のフォルダにまとめます。
