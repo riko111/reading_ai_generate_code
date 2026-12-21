@@ -14,6 +14,7 @@ ZennとQiitaで公開している「AIが書いたコードを読む練習」の
 | 4 | [重複を削除する関数は、どちらの値を残す？](https://zenn.dev/riko111/articles/3a3185e066e1cc) | 掲載済み：[remove_duplicates.py](./04-remove-duplicates/remove_duplicates.py) | [`04-remove-duplicates/`](./04-remove-duplicates/) |
 | 5 | [AIが書いたコードを読む練習5：C++の `i-- > 0`、最後の `i` はどうなる？](https://zenn.dev/riko111/articles/5a1e93287bdbee) | 掲載済み：[reverse_1.cpp](./05-reverse/reverse_1.cpp)、[reverse_2.cpp](./05-reverse/reverse_2.cpp) | [`05-reverse/`](./05-reverse/) |
 | 6 | [AIが書いたコードを読む練習6：設定ファイルが壊れているのに、なぜ普通に動く？](https://zenn.dev/riko111/articles/bc59b9bd304ad9) | 掲載済み：[settings_1.py](./06-json-settings/settings_1.py)、[settings_2.py](./06-json-settings/settings_2.py) | [`06-json-settings/`](./06-json-settings/) |
+| 7 | Listで返すだけでは守れない理由（Kotlin） | 掲載済み：[カート実装1](./07-kotlin-list-copy/ShoppingCart_1.kt)、[カート実装2](./07-kotlin-list-copy/ShoppingCart_2.kt)、[実行例](./07-kotlin-list-copy/ShoppingCartDemo.kt)、[浅いコピー](./07-kotlin-list-copy/ShallowCopyDemo.kt) | [`07-kotlin-list-copy/`](./07-kotlin-list-copy/) |
 | 番外編 | [2019年の私とClaudeが、同じFORTRANを移植したら](https://qiita.com/riko111/items/2875c8cc81c599024854) | 別リポジトリに掲載：[Numerical_calculation](https://github.com/riko111/Numerical_calculation) | このリポジトリには配置しません |
 
 ## サンプルコードの置き方
